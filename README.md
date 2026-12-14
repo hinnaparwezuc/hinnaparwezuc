@@ -58,9 +58,10 @@ A retrieval-augmented generation chatbot that answers questions from documents w
 
 `Python` `RAG` `LLMs` `Embeddings`
 
+
 ## My technical toolbox
 
-**Languages**
+**Programming Languages**
 
 ![Python](https://img.shields.io/badge/Python-A5B4FC?style=flat-square&logo=python&logoColor=312E81)
 ![Java](https://img.shields.io/badge/Java-C4B5FD?style=flat-square)
@@ -68,39 +69,65 @@ A retrieval-augmented generation chatbot that answers questions from documents w
 ![JavaScript](https://img.shields.io/badge/JavaScript-FBCFE8?style=flat-square&logo=javascript&logoColor=831843)
 ![C++](https://img.shields.io/badge/C%2B%2B-C7D2FE?style=flat-square&logo=cplusplus&logoColor=312E81)
 ![SQL](https://img.shields.io/badge/SQL-E9D5FF?style=flat-square)
+![PHP](https://img.shields.io/badge/PHP-FBCFE8?style=flat-square&logo=php&logoColor=831843)
 
-**Frameworks & Development**
+**Frameworks & APIs**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-A5B4FC?style=flat-square&logo=fastapi&logoColor=312E81)
 ![React](https://img.shields.io/badge/React-C4B5FD?style=flat-square&logo=react&logoColor=312E81)
 ![Node.js](https://img.shields.io/badge/Node.js-D8B4FE?style=flat-square&logo=nodedotjs&logoColor=581C87)
 ![Express](https://img.shields.io/badge/Express-FBCFE8?style=flat-square&logo=express&logoColor=831843)
+![Socket.io](https://img.shields.io/badge/Socket.io-C7D2FE?style=flat-square&logo=socketdotio&logoColor=312E81)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-E9D5FF?style=flat-square)
 
-**Artificial Intelligence**
+**Artificial Intelligence & Machine Learning**
 
 ![AI Agents](https://img.shields.io/badge/AI%20Agents-A5B4FC?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-C4B5FD?style=flat-square)
-![LLMs](https://img.shields.io/badge/LLMs-D8B4FE?style=flat-square)
+![LLMs](https://img.shields.io/badge/LLMs-C4B5FD?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-D8B4FE?style=flat-square)
 ![CLIP](https://img.shields.io/badge/CLIP-FBCFE8?style=flat-square)
 ![Embeddings](https://img.shields.io/badge/Embeddings-C7D2FE?style=flat-square)
 ![Vector Search](https://img.shields.io/badge/Vector%20Search-E9D5FF?style=flat-square)
+![HNSW](https://img.shields.io/badge/HNSW-A5B4FC?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-FBCFE8?style=flat-square)
 
-**Cloud & Data**
+**Cloud & Infrastructure**
 
 ![AWS](https://img.shields.io/badge/AWS-A5B4FC?style=flat-square)
 ![Azure](https://img.shields.io/badge/Azure-C4B5FD?style=flat-square)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-D8B4FE?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-FBCFE8?style=flat-square&logo=postgresql&logoColor=831843)
-![MongoDB](https://img.shields.io/badge/MongoDB-C7D2FE?style=flat-square&logo=mongodb&logoColor=312E81)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-E9D5FF?style=flat-square)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-D8B4FE?style=flat-square&logo=googlecloud&logoColor=581C87)
+![Docker](https://img.shields.io/badge/Docker-FBCFE8?style=flat-square&logo=docker&logoColor=831843)
+![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-C7D2FE?style=flat-square)
+![Amazon S3](https://img.shields.io/badge/Amazon%20S3-E9D5FF?style=flat-square)
+![Amazon EC2](https://img.shields.io/badge/Amazon%20EC2-FBCFE8?style=flat-square)
 
-**Engineering Tools**
+**Databases & Semantic Technologies**
 
-![Docker](https://img.shields.io/badge/Docker-A5B4FC?style=flat-square&logo=docker&logoColor=312E81)
-![Git](https://img.shields.io/badge/Git-C4B5FD?style=flat-square&logo=git&logoColor=581C87)
-![pytest](https://img.shields.io/badge/pytest-D8B4FE?style=flat-square&logo=pytest&logoColor=581C87)
-![Power BI](https://img.shields.io/badge/Power%20BI-FBCFE8?style=flat-square)
-![Tableau](https://img.shields.io/badge/Tableau-C7D2FE?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-A5B4FC?style=flat-square&logo=postgresql&logoColor=312E81)
+![MongoDB](https://img.shields.io/badge/MongoDB-C4B5FD?style=flat-square&logo=mongodb&logoColor=581C87)
+![MySQL](https://img.shields.io/badge/MySQL-D8B4FE?style=flat-square&logo=mysql&logoColor=581C87)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-FBCFE8?style=flat-square)
+![GraphDB](https://img.shields.io/badge/GraphDB-C7D2FE?style=flat-square)
+![RDF](https://img.shields.io/badge/RDF-E9D5FF?style=flat-square)
+![OWL](https://img.shields.io/badge/OWL-A5B4FC?style=flat-square)
+![SPARQL](https://img.shields.io/badge/SPARQL-FBCFE8?style=flat-square)
+
+**Data Engineering & Business Intelligence**
+
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-A5B4FC?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power%20BI-C4B5FD?style=flat-square)
+![Tableau](https://img.shields.io/badge/Tableau-D8B4FE?style=flat-square)
+![SSRS](https://img.shields.io/badge/SSRS-FBCFE8?style=flat-square)
+![ETL](https://img.shields.io/badge/ETL-C7D2FE?style=flat-square)
+![Lakehouse](https://img.shields.io/badge/Lakehouse-E9D5FF?style=flat-square)
+
+**Developer Tools & Testing**
+
+![Git](https://img.shields.io/badge/Git-A5B4FC?style=flat-square&logo=git&logoColor=312E81)
+![GitHub](https://img.shields.io/badge/GitHub-C4B5FD?style=flat-square&logo=github&logoColor=581C87)
+![VS Code](https://img.shields.io/badge/VS%20Code-D8B4FE?style=flat-square)
+![pytest](https://img.shields.io/badge/pytest-FBCFE8?style=flat-square&logo=pytest&logoColor=831843)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-C7D2FE?style=flat-square&logo=githubactions&logoColor=312E81)
 
 ## Currently exploring
 
