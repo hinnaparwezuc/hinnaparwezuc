@@ -15,7 +15,7 @@ Graduating May 2027
 
 ## About me
 
-I'm a computer science student at the University of Cincinnati interested in backend engineering, artificial intelligence, and search systems. I've previously interned at Siemens Digital Industries Software, working on AI applications and engineering research. I enjoy exploring new technologies and building projects that help me better understand how software work
+I'm a computer science student at the University of Cincinnati interested in backend engineering, artificial intelligence, and search systems. I've previously interned at Siemens Digital Industries Software, working on AI applications and engineering research. I enjoy exploring new technologies and experimenting with ideas through personal projects.
 ## Technical focus
 
 - AI systems and agent reliability
